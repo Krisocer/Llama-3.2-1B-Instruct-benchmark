@@ -1,0 +1,11 @@
+# Optional prompt-format ablation; compare only against an otherwise identical run.
+[model]
+id = "meta-llama/Llama-3.2-1B-Instruct"
+device = "cuda:0"
+dtype = "float16"
+
+[evaluation]
+num_fewshot = 0
+apply_chat_template = false
+batch_size = 1
+seed = 42

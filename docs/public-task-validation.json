@@ -1,0 +1,32 @@
+{
+  "pins": {
+    "datasets": {
+      "cais/mmlu": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "Rowan/hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "allenai/ai2_arc": "210d026faf9955653af8916fad021475a3f00453"
+    }
+  },
+  "tasks": {
+    "mmlu": {
+      "task": "mmlu_abstract_algebra",
+      "n": 100,
+      "choice_count_first": 4,
+      "target_first": 1,
+      "dataset_fingerprint": "a405e35a20e96c3e"
+    },
+    "hellaswag": {
+      "task": "hellaswag",
+      "n": 10042,
+      "choice_count_first": 4,
+      "target_first": 3,
+      "dataset_fingerprint": "e9aa756f5c1e45ab"
+    },
+    "arc_challenge": {
+      "task": "arc_challenge",
+      "n": 1172,
+      "choice_count_first": 4,
+      "target_first": 2,
+      "dataset_fingerprint": "a4361c3f3e560fcd"
+    }
+  }
+}
