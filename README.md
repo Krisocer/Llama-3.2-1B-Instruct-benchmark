@@ -118,4 +118,3 @@ ruff format --check .
 
 Lightweight unit tests require neither model weights nor network access. With evaluation dependencies installed, an additional CPU integration test constructs a random tiny Llama and exercises real multiple-choice scoring. CI does not download gated weights. See [VALIDATION.md](docs/VALIDATION.md) for completed checks and remaining validation work.
 
-Instructors can use [TEACHING.md](docs/TEACHING.md) to schedule and assess the assignment. Repository code is MIT-licensed; models and datasets retain their own terms. See [PUBLISHING.md](docs/PUBLISHING.md) to publish your own GitHub starter repository.
