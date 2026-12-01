@@ -4,7 +4,7 @@ A student project for running **`meta-llama/Llama-3.2-1B-Instruct`** locally and
 
 Llama 2 is a model family with 7B, 13B, and 70B variants; its name does not mean two billion parameters. This project uses the smaller Llama 3.2 1B Instruct model, which accepts text and generates text.
 
-## What students must complete
+## You need to complete
 
 1. Generate text on their own machine and save a deployment record.
 2. Pass smoke and quick checks, then complete full evaluations on all three datasets.
